@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Chae Won's Wiki Page</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Responsive Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Chae Won's Wiki</a>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link active">About Me</a>
+                </li>
+                <li class="nav-item">
+                    <a href="interests.html" class="nav-link">Interests</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>About Me</h1>
+        <p>Learn more about my background and education</p>
+    </div>
+
+    <!-- Main Content -->
+    <main class="container">
+        <section class="content-section">
+            <h2>Education Background</h2>
+            <p>I'm currently pursuing my degree in Geography Data Science at the University of Washington. My studies focus on the intersection of geography, technology, and data analysis.</p>
+            
+            <h3>Areas of Focus</h3>
+            <ul class="focus-list">
+                <li><strong>Geographic Information Systems (GIS)</strong> - Analyzing spatial data and creating meaningful visualizations</li>
+                <li><strong>Web Mapping</strong> - Building interactive maps for web applications</li>
+                <li><strong>Data Modeling</strong> - Creating models to understand complex geographic patterns</li>
+            </ul>
+        </section>
+
+        <!-- Accordion for Useful Resources (Customized Style #3) -->
+        <section class="content-section">
+            <h2>Useful Resources</h2>
+            <p>Here are some helpful links I frequently use in my studies:</p>
+            
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-button">
+                        <span>📚 Documentation & Guides</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <ul class="resource-list">
+                            <li><a href="https://docs.github.com" target="_blank">GitHub Documentation</a> - Essential for version control and collaboration</li>
+                            <li><a href="https://www.markdownguide.org" target="_blank">Markdown Guide</a> - Learn markdown syntax for documentation</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button">
+                        <span>🏫 Academic Resources</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <ul class="resource-list">
+                            <li><a href="https://geography.washington.edu" target="_blank">UW Geography Department</a> - My academic home</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-button">
+                        <span>💻 Development Tools</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <ul class="resource-list">
+                            <li><a href="https://stackoverflow.com" target="_blank">Stack Overflow</a> - Finding solutions to coding challenges</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fun Fact Section -->
+        <section class="content-section fun-fact-section">
+            <h2>Fun Fact About Seattle</h2>
+            <div class="fun-fact-card">
+                <div class="fun-fact-icon">☁️</div>
+                <p>Did you know? Seattle has more than <span class="strikethrough">200</span> <strong>300</strong> cloudy days per year, making it one of the cloudiest cities in the United States!</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Chae Won's Wiki Page. Created for GEOG 328 Lab 2.</p>
+            <p><em>Last updated: October 2025</em></p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
